@@ -1,8 +1,6 @@
 # 🏛️ Boardroom-in-a-Box
 **Powered by CrewAI + OpenAI**
 
-🌐 **[View Live Application](https://crewai-boardroom-in-a-box.vercel.app)**
-
 > **Simulate executive board meetings with AI. Enter a strategic scenario and watch as AI agents—CEO, CFO, CMO, CTO, COO, and Facilitator—debate, analyze, and produce actionable board decisions in real-time.** ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -212,8 +210,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 <div align="center">
-
-[Live Demo](https://crewai-boardroom-in-a-box.vercel.app)
 
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/derril-tech)
 
